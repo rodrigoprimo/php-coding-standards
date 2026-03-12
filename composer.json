@@ -1,6 +1,6 @@
 {
     "name": "genealabs/php-coding-standards",
-    "type": "library",
+    "type": "phpcodesniffer-standard",
     "license": "MIT",
     "authors": [
         {
